@@ -1,0 +1,475 @@
+:root{
+  --primary:#2563eb;        /* Blue clean */
+  --secondary:#0f172a;      /* Dark navy */
+  --accent:#22c55e;         /* WhatsApp green */
+  --light:#f8fafc;
+  --gray:#64748b;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  font-family:'Poppins',sans-serif;
+  background:var(--light);
+  color:var(--secondary);
+}
+
+/* Pages */
+.page{
+  display:none;
+  padding:60px 6%;
+  min-height:100vh;
+  animation:fade 0.5s ease;
+}
+
+.page.active{display:block;}
+
+@keyframes fade{
+  from{opacity:0;transform:translateY(25px);}
+  to{opacity:1;transform:translateY(0);}
+}
+
+/* Headings */
+h1{
+  text-align:center;
+  font-size:42px;
+  margin-bottom:15px;
+}
+
+.desc{
+  text-align:center;
+  color:var(--gray);
+  margin-bottom:40px;
+  font-size:18px;
+}
+
+/* Buttons */
+.btn{
+  padding:14px 34px;
+  border:none;
+  border-radius:10px;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.25s ease;
+  text-decoration:none;
+  display:inline-block;
+}
+
+.primary{
+  background:var(--primary);
+  color:white;
+}
+
+.back{
+  background:white;
+  border:2px solid var(--primary);
+  color:var(--primary);
+}
+
+.whatsapp{
+  background:var(--accent);
+  color:white;
+}
+
+.btn:hover{
+  transform:translateY(-3px);
+  box-shadow:0 10px 25px rgba(0,0,0,0.12);
+}
+
+/* HERO */
+.hero{
+  text-align:center;
+  padding:80px 0 50px;
+}
+
+.tagline{
+  font-size:20px;
+  color:var(--gray);
+  margin-bottom:35px;
+}
+
+/* Features */
+.features{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:25px;
+  margin-top:50px;
+}
+
+.feature{
+  background:white;
+  border-radius:14px;
+  padding:25px;
+  box-shadow:0 8px 30px rgba(0,0,0,0.05);
+}
+
+.feature h3{
+  margin-top:0;
+  color:var(--primary);
+}
+
+/* Business Box */
+.business-box{
+  margin-top:60px;
+  background:white;
+  padding:40px;
+  border-radius:16px;
+  box-shadow:0 12px 40px rgba(0,0,0,0.08);
+}
+
+.subtitle{
+  color:var(--gray);
+  margin-bottom:20px;
+}
+
+.business-box ul{
+  padding-left:20px;
+}
+
+.business-box li{
+  margin-bottom:8px;
+}
+
+/* CONTACT + WHATSAPP */
+.contact-box{
+  margin-top:30px;
+  padding:20px;
+  background:#f1f5f9;
+  border-radius:12px;
+}
+
+.phone{
+  font-size:20px;
+  font-weight:700;
+}
+
+.phone a{
+  color:var(--accent);
+  text-decoration:none;
+}
+
+/* Sticky WhatsApp Button */
+.sticky-whatsapp{
+  position:fixed;
+  bottom:25px;
+  right:25px;
+  background:var(--accent);
+  color:white;
+  padding:16px 22px;
+  border-radius:50px;
+  font-weight:700;
+  text-decoration:none;
+  box-shadow:0 10px 25px rgba(0,0,0,0.25);
+  z-index:999;
+}
+
+/* Circles */
+.circle-grid{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  flex-wrap:wrap;
+}
+
+.circle{
+  width:160px;
+  height:160px;
+  border-radius:50%;
+  background:white;
+  border:3px solid var(--primary);
+  color:var(--primary);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:22px;
+  font-weight:700;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.circle:hover{
+  background:var(--primary);
+  color:white;
+}
+
+/* Countries */
+.country-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+}
+
+.country{
+  background:white;
+  padding:14px;
+  border-radius:10px;
+  border:2px solid var(--primary);
+  cursor:pointer;
+  text-align:center;
+  font-weight:600;
+}
+
+.country:hover{
+  background:var(--primary);
+  color:white;
+}
+
+/* Categories */
+.category-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:18px;
+}
+
+.category{
+  background:white;
+  padding:18px;
+  border-radius:12px;
+  border:2px solid #e2e8f0;
+  font-weight:600;
+  cursor:pointer;
+}
+
+.category:hover{
+  border-color:var(--primary);
+}
+
+/* Products */
+.product-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:25px;
+}
+
+.product{
+  background:white;
+  border-radius:16px;
+  padding:18px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.07);
+}
+
+.product img{
+  width:100%;
+  border-radius:12px;
+  margin-bottom:10px;
+}
+/* ==========================
+   MOBILE-FRIENDLY OVERRIDE
+========================== */
+@media (max-width: 768px) {
+    body {
+        font-size:18px !important; /* font weyn mobile */
+    }
+    h1 { font-size:28px !important; }
+    .desc { font-size:16px !important; }
+
+    .circle {
+        width:120px !important;
+        height:120px !important;
+        font-size:18px !important;
+    }
+
+    .country-grid {
+        grid-template-columns:1fr !important; /* 1 column mobile */
+        gap:12px !important;
+    }
+
+    .country {
+        font-size:16px !important;
+        padding:12px !important;
+    }
+
+    .category-grid {
+        grid-template-columns:1fr !important;
+        gap:12px !important;
+    }
+
+    .category {
+        font-size:16px !important;
+        padding:14px !important;
+    }
+
+    .product-grid {
+        grid-template-columns:1fr !important;
+        gap:15px !important;
+    }
+
+    .product {
+        padding:14px !important;
+    }
+
+    .btn {
+        padding:16px 32px !important;
+        font-size:16px !important;
+    }
+}
+.error{
+  text-align:center;
+  color:red;
+  font-weight:600;
+}
+
+footer{
+  margin-top:30px;
+  text-align:center;
+  color:var(--gray);
+}
+/* ==========================
+   MOBILE APP STYLE OVERRIDE
+========================== */
+html, body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; /* prevent horizontal scroll */
+}
+
+/* Mobile-friendly adjustments */
+@media (max-width: 768px) {
+    body {
+        font-size:18px !important; /* text bigger for mobile */
+    }
+
+    h1 { font-size:28px !important; }
+    .desc { font-size:16px !important; }
+
+    /* Buttons */
+    .btn {
+        padding:16px 32px !important;
+        font-size:16px !important;
+    }
+
+    /* Circles / categories / products */
+    .circle, .category, .product {
+        width:100% !important; /* fill screen */
+        font-size:16px !important;
+    }
+
+    /* Country grids */
+    .country-grid, .category-grid, .product-grid {
+        grid-template-columns:1fr !important; /* single column mobile */
+        gap:12px !important;
+    }
+
+    .country, .category, .product {
+        padding:12px !important;
+        font-size:16px !important;
+    }
+
+    /* WhatsApp sticky button */
+    .sticky-whatsapp{
+        bottom:20px !important;
+        right:20px !important;
+        padding:18px 28px !important;
+        font-size:16px !important;
+    }
+}
+/* ==========================
+   Backgrounds for all pages
+========================== */
+.page {
+    background: linear-gradient(135deg, #f5f7fa, #c3cfe2); /* Soft gradient light blue */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: background 0.5s ease;
+}
+/* Welcome Page */
+.welcome-page {
+    background: linear-gradient(120deg, #a1c4fd, #c2e9fb);
+}
+
+/* Continents Page */
+.continents-page {
+    background: linear-gradient(135deg, #ffecd2, #fcb69f);
+}
+
+/* Countries Page */
+.countries-page {
+    background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+}
+
+/* Products Page */
+.products-page {
+    background: linear-gradient(135deg, #89f7fe, #66a6ff);
+}
+/* ==========================
+   Animated Gradient Backgrounds per Page
+========================== */
+
+/* --- Welcome Page --- */
+.welcome-page {
+    position: relative;
+    min-height: 100vh;
+    background: linear-gradient(-45deg, #a1c4fd, #c2e9fb, #fbc2eb, #89f7fe);
+    background-size: 400% 400%;
+    animation: gradientBG1 15s ease infinite;
+}
+
+@keyframes gradientBG1 {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* --- Continents Page --- */
+.continents-page {
+    position: relative;
+    min-height: 100vh;
+    background: linear-gradient(-45deg, #ffecd2, #fcb69f, #ff9a9e, #fad0c4);
+    background-size: 400% 400%;
+    animation: gradientBG2 18s ease infinite;
+}
+
+@keyframes gradientBG2 {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* --- Countries Page --- */
+.countries-page {
+    position: relative;
+    min-height: 100vh;
+    background: linear-gradient(-45deg, #fbc2eb, #a6c1ee, #fdfbfb, #ebc0fd);
+    background-size: 400% 400%;
+    animation: gradientBG3 20s ease infinite;
+}
+
+@keyframes gradientBG3 {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* --- Products Page --- */
+.products-page {
+    position: relative;
+    min-height: 100vh;
+    background: linear-gradient(-45deg, #89f7fe, #66a6ff, #cfd9df, #e2ebf0);
+    background-size: 400% 400%;
+    animation: gradientBG4 22s ease infinite;
+}
+
+@keyframes gradientBG4 {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* --- Overlay for Text Readability --- */
+.page::before {
+    content: "";
+    position: absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background: rgba(255,255,255,0.2);
+    pointer-events:none;
+    border-radius:inherit;
+}

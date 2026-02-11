@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Mobile App Friendly Meta -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta charset="UTF-8">
+<title>Amoophii Sharma Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PAGE 1 : LANDING -->
+<section class="page active" id="page1">
+  <div class="hero"> 
+    <h1>Welcome to Amoophii Sharma’s Global Store</h1>
+    <p class="tagline">
+      Buy • Sell • Connect • Grow Your Business Digitally With Confidence
+    </p>
+
+    <button class="btn primary" onclick="goToPage(2)">OPEN STORE</button>
+    <a class="btn whatsapp"
+       href="https://wa.me/254742159950"
+       target="_blank">
+       Chat on WhatsApp
+    </a>
+  </div>
+
+  <div class="features">
+    <div class="feature">
+      <h3>🌍 Worldwide Access</h3>
+      <p>
+        Our platform connects Africa, Asia, America, and Europe in one powerful marketplace.
+      </p>
+    </div>
+    <div class="feature">
+      <h3>🛒 All Products in One Place</h3>
+      <p>
+        From electronics to food, education, tickets, and premium private items.
+      </p>
+    </div>
+    <div class="feature">
+      <h3>⚡ Fast & Secure</h3>
+      <p>
+        Easy navigation, trusted sellers, and direct WhatsApp communication.
+      </p>
+    </div>
+  </div>
+
+  <div class="business-box">
+    <h2>Super Sharma Market</h2>
+    <p class="subtitle">Your Digital Business Partner</p>
+
+    <p>
+      Super Sharma Market empowers individuals and companies by providing modern digital solutions,
+      online business platforms, and global product access.
+    </p>
+
+    <h3>Our Services</h3>
+    <ul>
+      <li>✔ Website Design & Development</li>
+      <li>✔ Mobile Application Development</li>
+      <li>✔ Online Business Stores</li>
+      <li>✔ Digital Marketing & Branding</li>
+    </ul>
+
+    <div class="contact-box">
+      <h3>Contact Us Anytime</h3>
+      <p>Email: info@amoophiistore.com</p>
+      <p class="phone">
+        WhatsApp:
+        <a href="https://wa.me/254742159950" target="_blank">
+          +254742159950
+        </a>
+      </p>
+    </div>
+
+    <footer>
+      © 2026 Super Sharma Market. All rights reserved.
+    </footer>
+  </div>
+</section>
+
+<!-- PAGE 2 : CONTINENTS -->
+<section class="page" id="page2">
+  <h1>Choose Your Continent</h1>
+  <p class="desc">
+    Select your region to explore trusted sellers, products, and services near you.
+  </p>
+
+  <div class="circle-grid">
+    <div class="circle" onclick="selectContinent('Africa')">Africa</div>
+    <div class="circle" onclick="selectContinent('Asia')">Asia</div>
+    <div class="circle" onclick="selectContinent('America')">America</div>
+    <div class="circle" onclick="selectContinent('Europe')">Europe</div>
+  </div>
+
+  <div class="cta">
+    <p>
+      💬 Need help choosing? Our team is ready to assist you instantly.
+    </p>
+    <a href="https://wa.me/254742159950" target="_blank" class="btn whatsapp">
+      Talk to Support
+    </a>
+  </div>
+
+  <div class="nav">
+    <button class="btn back" onclick="goToPage(1)">◀ Back</button>
+  </div>
+</section>
+
+<!-- PAGE 3 : COUNTRIES -->
+<section class="page" id="page3">
+  <h1 id="continentTitle"></h1>
+  <p class="desc">
+    Browse all available countries with their markets under this continent.
+    Click any country to continue.
+  </p>
+
+  <div class="country-grid" id="countries"></div>
+
+  <div class="trust">
+    <p>
+      🔒 Trusted Sellers 
+      📦 Verified Products 
+      🤝 Direct Communication 
+    +Discount 24 Hours
+    </p>
+  </div>
+
+  <div class="nav">
+    <button class="btn back" onclick="goToPage(2)">◀ Back</button>
+  </div>
+</section>
+
+<!-- PAGE 4 : CATEGORIES -->
+<section class="page" id="page4">
+  <h1>Explore Product Categories</h1>
+  <p class="desc">
+    Search or select from our wide range of products and services.
+  </p>
+
+  <input type="text"
+         id="search"
+         placeholder="Search for products or services..."
+         onkeyup="searchProduct()">
+
+  <div class="category-grid" id="categories"></div>
+  <p id="notFound" class="error"></p>
+
+  <div class="promo">
+    <h3>Why Customers Choose Us?</h3>
+    <p>
+      ✔  Quick delivery 
+      ✔ Competitive prices  
+      ✔ Premium & private products  
+      ✔ Fast response via WhatsApp  
+      ✔ Global & local access
+    </p>
+  </div>
+
+  <div class="nav">
+    <button class="btn back" onclick="goToPage(3)">◀ Back</button>
+  </div>
+</section>
+
+<!-- PAGE 5 : PRODUCTS -->
+<section class="page" id="page5">
+  <h1>Available Products</h1>
+  <p class="desc">
+    All products listed below are verified and ready for order. Wellcome To Amoophii Store 
+  </p>
+
+  <div class="product-grid" id="products"></div>
+
+  <div class="final-cta">
+    <h3>Ready to Order?</h3>
+    <p>
+      Contact us directly and get fast support and best deals.
+    </p>
+    <a href="https://wa.me/254742159950" target="_blank" class="btn whatsapp">
+      Order via WhatsApp
+    </a>
+  </div>
+
+  <div class="nav">
+    <button class="btn back" onclick="goToPage(4)">◀ Back</button>
+  </div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
